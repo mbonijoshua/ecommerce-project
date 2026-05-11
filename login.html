@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login form</title>
+    <style>
+        body {
+          font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+          text-align: center;
+        }
+
+        h1 {
+            color: rgb(16, 16, 204);
+        }
+
+        .login-form {
+            display: inline-block;
+            border-style: solid;
+            border-radius: 8px;
+            padding: 20px 30px;
+            height: 400px;
+            margin-top: 70px;
+        }
+
+        .email-input, .password-input,.login-btn {
+            width: 500px;
+            height: 40px;
+            margin-bottom: 20px;
+            border-radius: 4px;
+            padding-left: 15px;
+            font-size: 15px;
+        }
+
+        .remember-forgot {
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+        }
+
+        .login-btn {
+            width: 520px;
+            margin-top: 20px;
+            margin-bottom: 0;
+            border-radius: 10px;
+            border: none;
+            background-color: rgb(16, 16, 204);
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.5s;
+        }
+
+        .login-btn:hover {
+            opacity: 0.9;
+        }
+
+        .login-btn:active {
+            transform: translateY(10px)
+        }
+
+        a {
+            text-decoration: none;
+            color: rgb(16, 16, 204);
+        }
+    </style>
+</head>
+<body>
+   <div class="login-form">
+       <h1>Welcome to ShopSphere</h1>
+       <input type="text" class="email-input" placeholder="Email"><br>
+       <input type="password" class="password-input" placeholder="Password"><br>
+       <div class="remember-forgot">
+         <div><input type="checkbox"><span>Remember Me</span></div>
+         <div><a href="new-password.html">Forgot password</a></div>
+       </div>
+       <a href="index.html"><button class="login-btn">Login</button></a>
+       <p>Don't have an account <a href="#">Register Now</a></p>
+   </div>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
